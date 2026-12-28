@@ -911,6 +911,8 @@ See multi-emulators section for "Emma 02 emulator"
 | [TGB Dual-L](https://github.com/libertyernie/tgbdual_L)                        | :heavy_check_mark: | GPLv2                                          | :x:  | :x:                | :heavy_minus_sign: | GB, GBC                 | :computer:                                                                                                                |
 | [VGB (AKA Virtual Game Boy)](https://fms.komkon.org/VGB/)                      | :x:                | Proprietary                                    | :x:  | :heavy_check_mark: | :heavy_check_mark: | GB, GBC, Super Game Boy | :computer: :penguin: :imp: :robot: :floppy_disk:                                                                          |
 | [Wzonka-Lad](https://www.villehelin.com/wzonka-lad.html)                       | :heavy_check_mark: | GPLv2                                          | :x:  | :x:                | :heavy_check_mark: | GB                      | Amiga                                                                                                                     |
+- [badgeboy](https://github.com/anxkhn/badgeboy) - Game Boy and Game Boy Color emulator written in C for the GitHub Universe 2025 badge (Pimoroni Tufty 2350, RP2350B).
+
 
 #### Nintendo Game Boy Advance
 
